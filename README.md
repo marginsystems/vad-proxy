@@ -4,6 +4,8 @@
 
 **[Watch the project walkthrough on YouTube](https://www.youtube.com/watch?v=v0QNBml8gkU)** — architecture, Voice Lab demo, and why local VAD + cloud STT/LLM.
 
+If vad-proxy is useful to you, please [star the repository](https://github.com/marginsystems/vad-proxy): it helps other developers find it.
+
 ## What it does
 
 `vad-proxy` listens to an audio stream, uses a **local Silero VAD** (~2 MB ONNX, no PyTorch) to detect when you start and stop talking, transcribes speech with a **pluggable cloud STT** backend, runs the raw transcript through a **DeepSeek smart-layer** (fix mis-transcribed words and judge whether you actually finished your turn), and delivers the final text via a **pluggable output adapter** or the GraphQL voice API.
